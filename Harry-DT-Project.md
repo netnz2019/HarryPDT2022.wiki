@@ -9,6 +9,14 @@ Managing bookings from multiple different sources for multiple several different
 The data for the project is downloaded from multiple different sources int the XLS format. This is done using a combination of selenium and requests libraries  as none of the sites have a public API. The Data is then formatted using a prebuild XLS macro which runs on command. This changes the format of all the sources into one universal format. The data is then combined and sorted by date. The range of data can be changed using a calendar in the GUI. Data can also be manually input using the the GUI.
 
 ### Outputs
-The main output of the program will be a an XLS spreadsheet with all the Bookings from the different sources in Chronological order.
+The main output of the program will be a an XLS spreadsheet with all the Bookings from the different sources in Chronological order. As well as this individual bookings can be searched and the necessary information displayed in the GUI.
+
+### Data Storage
+The data will all be stored in XLS format.
+
+## "Nice to have"
+If I have time the Stakeholder would also like:
+* Automatically create a new Spreadsheet every week with Booking information for the Cleaners
+* More to come with further meetings.....
 
 
