@@ -1,2 +1,14 @@
-### Back Ground Info 
-Managing bookings from multiple different sources for multiple several different rooms can be tedious. My Stakeholder has asked me to develop an intuitive system which collects this booking information, combines the sources together into one excel sheet and format it accordingly. All this controlled from an easy to use GUI.
+# Brief
+
+Managing bookings from multiple different sources for multiple several different rooms can be tedious. My Stakeholder(mum) has asked me to develop an intuitive system which collects this booking information, combines the sources together into one Excel sheet and format it accordingly. All this controlled from an easy to use GUI.
+
+## Data
+
+### Inputs
+
+The data for the project is downloaded from multiple different sources int the XLS format. This is done using a combination of selenium and requests libraries  as none of the sites have a public API. The Data is then formatted using a prebuild XLS macro which runs on command. This changes the format of all the sources into one universal format. The data is then combined and sorted by date. The range of data can be changed using a calendar in the GUI. Data can also be manually input using the the GUI.
+
+### Outputs
+The main output of the program will be a an XLS spreadsheet with all the Bookings from the different sources in Chronological order.
+
+
