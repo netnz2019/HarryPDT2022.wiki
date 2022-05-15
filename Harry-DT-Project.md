@@ -17,6 +17,7 @@ The data will all be stored in XLS format.
 ## "Nice to have"
 If I have time the Stakeholder would also like:
 * Automatically create a new Spreadsheet every week with Booking information for the Cleaners
-* More to come with further meetings.....
+* The Ability to search for a guest in the GUI and receive a useful information(dates, number of nights, which room, cost)
+* Add notes to specific bookings which can also be read in the GUI 
 
 
