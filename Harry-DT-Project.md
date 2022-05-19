@@ -6,7 +6,7 @@ Managing bookings from multiple different sources for several different rooms ca
 
 ### Inputs
 
-The data for the project is downloaded from multiple different sources int the XLS format. This is done using a combination of selenium and requests libraries  as none of the sites have a public API. The Data is then formatted using a prebuild XLS macro which runs on command. This changes the format of all the sources into one universal format. The data is then combined and sorted by date. The range of data can be changed using a calendar in the GUI. Data can also be manually input using the the GUI.
+The data for the project is downloaded from multiple different sources([Booking.com](booking.com), [Vrbo](vrbo.com)) int the XLS format. This is done using a combination of selenium and requests libraries  as none of the sites have a public API. The Data is then formatted using a prebuild XLS macro which runs on command. This changes the format of all the sources into one universal format. The data is then combined and sorted by date. The range of data can be changed using a calendar in the GUI. Data can also be manually input using the the GUI.
 
 ### Outputs
 The main output of the program will be a an XLS spreadsheet with all the Bookings from the different sources in Chronological order. As well as this individual bookings can be searched and the necessary information displayed in the GUI.
