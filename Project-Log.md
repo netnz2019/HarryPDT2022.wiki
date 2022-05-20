@@ -13,3 +13,9 @@ This setup isn't as efficient and takes 10-15 seconds to do the downloads if the
 ### Next week:
 Ill research ways to run a python script from a java GUI and make a Simple GUI to test this.
 
+***
+
+
+
+
+
