@@ -24,7 +24,9 @@ Ill research ways to run a python script from a java GUI and make a Simple GUI t
 
 ## 21/5/22-27/5/22
 
-I tried a few different methods of running the Python files from a java Gui but I found this limited how much I could interact with the python files and what arguments could be given. Instead, I move to a python based Gui known as [PyQt5](https://pypi.org/project/PyQt5/). There is a drag and drop designer available and so I used this to create a very simple GUI with a button and 2 calendars. The purpose of this is to test how to run the download script and pass in arguments. This was successful and the simple GUI can be seen below
+I tried a few different methods of running the Python files from a java Gui but I found this limited how much I could interact with the python files and what arguments could be given. Instead, I move to a python based Gui known as [PyQt5](https://pypi.org/project/PyQt5/). There is a drag and drop designer available and so I used this to create a very simple GUI with a button and 2 calendars. The purpose of this is to test how to run the download script and pass in arguments. This was successful and the simple GUI can be seen below:
+
+![](https://github.com/netnz2019/blob/main/wiki%20files/VerySimpleGUI.png)
 
 
 
