@@ -16,6 +16,11 @@ After the first attempt I tried a different approach. This time I used a web dri
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Dowload%20Chart.png)
 This setup isn't as efficient and takes 10-15 seconds(Depending on WIFI speeds) to do the downloads if the Saved cookies are expired, however if the cookies are still valid this only takes a few seconds.  
 
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Commits13-20.png)
+
+
+
+
 ### Next week:
 Ill research ways to run a python script from a java GUI and make a Simple GUI to test this.
 
