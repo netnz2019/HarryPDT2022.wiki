@@ -14,7 +14,7 @@ The first version of this code was probably the most efficient. It used the Requ
 After the first attempt I tried a different approach. This time I used a web driver, put simply this is a special web browser where the computer controls everything. To  do this I used the selenium Library in combination with a chrome web driver. Using the xpath of the login elements the computer logs into [Booking.com](https://booking.com) collects the cookies and saves them. Requests then takes these cookies and askes  [Booking.com](https://booking.com) for the download in exchange for the cookies. This is easier to understand in the flow chart below 
 
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Dowload%20Chart.png)
-This setup isn't as efficient and takes 10-15 seconds to do the downloads if the Saved cookies are expired, however if the cookies are still valid this only takes a few seconds.  
+This setup isn't as efficient and takes 10-15 seconds(Depending on WIFI speeds) to do the downloads if the Saved cookies are expired, however if the cookies are still valid this only takes a few seconds.  
 
 ### Next week:
 Ill research ways to run a python script from a java GUI and make a Simple GUI to test this.
@@ -24,7 +24,7 @@ Ill research ways to run a python script from a java GUI and make a Simple GUI t
 
 ## 21/5/22-27/5/22
 
-I tried a few different methods of running the Python files from a java Gui but I found this limited how much I could interact with the python files and what arguments could be given. Instead I move to a python based Gui know as [PyQt5](https://pypi.org/project/PyQt5/). Their is a drag and drop desinger avaliable and so i used this to create a very simple gui with a button and 2 calendars. This 
+I tried a few different methods of running the Python files from a java Gui but I found this limited how much I could interact with the python files and what arguments could be given. Instead, I move to a python based Gui known as [PyQt5](https://pypi.org/project/PyQt5/). There is a drag and drop designer available and so I used this to create a very simple GUI with a button and 2 calendars. The purpose of this is to test how to run the download script and pass in arguments. This was successful and the simple GUI can be seen below
 
 
 
