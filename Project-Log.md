@@ -36,6 +36,7 @@ I tried a few different methods of running the Python files from a java Gui but 
 After testing that was all working I started on the Code to get the downloads from Vrbo, this was essentially the same as what was used for the booking.com downland file. Using the same structure which had proved to work for booking.com I made some tweaks and added in the new Xpaths of the different login inputs. Once the login code was working I search through the site's cookies looking for the one responsible for identifying a trusted device. After finding that I implemented that into the code and it was all working flawlessly(well for now). Now I had the 2 scripts used to download the bookings from both Booking.com and Vrbo.
 
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Commits21-27.png)
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Project1.png)
 
 
 ### Next Week:
