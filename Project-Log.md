@@ -48,6 +48,9 @@ I plan on getting the formatting of the two data sets working. The plan is to us
 
 ## 3/6/22-10/06/22
 
+This week I worked on a few things mainly just fixing bugs in the download script and mucking around with the formatting code. The first bug I fixed was the 500 error bug, I'm not exactly sure what was causing it but I think it may have had something to do with invalid date inputs. I accidentally fixed this issue while trying to make the code more efficient. Previously the program would go to multiple different pages to get the download link now however it logs in and requests the download straight away, sending the necessary dates in the download URL. This not only shortened the time taken for the downloads to run by 10 seconds but also solved the 500 error. I also encountered another error, in the early development of the code I would always run it in a headed mode where the browser would open up on your screen and the computer would do the actions, when I went to run the code in Headless mode(the browser runs in the background) the files would not download, it would do everything else but when it got to downloading it nothing would show up. I searched around on Stack exchange and it appeared to be a common issue. It was caused by the chrome browser blocking downloads while in Automated Headless mode as it is a security risk. However this can be avoided by disabling some of the browsers features and firewalls as well as specifying exactly where you want the file to download. I also played around with formatting the XLS into a universal format. I have now decided to use XLSX rather than XLS as its a bit outdated. I think the easiest and most efficient way to format it is to use two macros which format the files into a universal format then merge them together and sort by date.
+
+
 
 
 
