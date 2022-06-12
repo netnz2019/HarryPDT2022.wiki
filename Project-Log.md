@@ -43,6 +43,12 @@ After testing that was all working I started on the Code to get the downloads fr
 I plan on getting the formatting of the two data sets working. The plan is to use a macro to save having to handwrite all the steps to format the XLS files.
 
 
+***
+
+
+## 3/6/22-10/06/22
+
+
 
 
 
