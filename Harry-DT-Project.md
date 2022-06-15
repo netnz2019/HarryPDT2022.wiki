@@ -12,7 +12,7 @@ The data for the project is downloaded from multiple different sources([Booking.
 The main output of the program will be a an XLS spreadsheet with all the Bookings from the different sources in Chronological order. As well as this individual bookings can be searched and the necessary information displayed in the GUI.
 
 ### Data Storage
-The data will all be stored in XLS format.
+The data will all be stored in XLSX format.
 
 ## "Nice to have"
 If I have time the Stakeholder would also like:
