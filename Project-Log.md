@@ -52,6 +52,7 @@ This week I worked on a few things mainly just fixing bugs in the download scrip
 
 
 ### Stakeholder Update:
+**Improvement**
 After chatting with my stake holder and showing her my progress so far she informed me of a few changes. One of these is the range of dates the file has, originally the plan was to take the bookings from the current date to a year into the future. However the stakeholder intends to use the spreadsheet to assist with her Biannual GST so instead the spreadsheet dates will range between the due dates of her GST. This is a fairly simple change. I have also changed my output file type to XLSX as per the Stockholders request as XLS is now severely outdated and does not match the other excel file formats the Stake Holder uses
 
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Project2.png)
