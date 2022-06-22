@@ -62,6 +62,8 @@ After chatting with my stake holder and showing her my progress so far she infor
 ***
 ## 11/17/22-17/6/22
 
+This week I focused on the organizing how and where the files download in preparation for writing the formatting code. This involved telling google chrome where i want the default download location to be. However the current code would download it under the same name each time and if their was an older version of the file in the folder it would cause an error. To fix this I used a Try: statement to try and delete any files under that name. It would then be replaced with the up to date file. I also worked on the stakeholder feedback from last week and changed the output to XLSX by converting the xls using the [Pandas](https://www.bing.com/ck/a?!&&p=411962961da477872a1825fc7e33143f2ffd4e9b11763f658374ad31c578ab2cJmltdHM9MTY1NTk0MTI4MyZpZ3VpZD0yNTBkNTI4NS01NjZmLTQxM2YtYjg1Ny0zNmRhZjQ0YTBkMzcmaW5zaWQ9NTE3MQ&ptn=3&fclid=d2d541e0-f284-11ec-8155-4ac9f3fb1405&u=a1aHR0cHM6Ly9weXBpLm9yZy9wcm9qZWN0L3BhbmRhcy8&ntb=1) library.
+
 
 
 
