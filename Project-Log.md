@@ -69,6 +69,16 @@ This week I focused on the organizing how and where the files download in prepar
 
 
 
+***
+
+18/06/22-24/06/22
+
+With all the files downloading correctly and to the right place it was time to write the code to format them and then merge them together. To do this I used the [Openpyxl](https://www.bing.com/ck/a?!&&p=960333ed422ea9f04362c501114cdbd0acfe2dedbe6126e0bd0bf93643932e2bJmltdHM9MTY1NTk0MTQwNSZpZ3VpZD1lNWY3MTI1MC1iMTE1LTQ3MjgtYjE4MS1kZjBjNTA0OTRiNDQmaW5zaWQ9NTE2NA&ptn=3&fclid=1b9cf7fc-f285-11ec-9d4a-094aac1c749a&u=a1aHR0cHM6Ly9weXBpLm9yZy9wcm9qZWN0L29wZW5weXhsLw&ntb=1) library which allows you to easily interact with excel files. I formatted like in the diagram below:
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/excell.png)
+
+
+
+
 
 
 
