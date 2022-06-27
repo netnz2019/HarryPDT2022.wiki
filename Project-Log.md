@@ -77,6 +77,8 @@ With all the files downloading correctly and to the right place it was time to w
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/excell.png)
 This was rather simple however file coming from booking.com did not have the total nights stay however this was a pretty easy fix by inserting a column and setting it to the value of date of departure minus the date or arrival. And running this in a for loop for each cell. The downloaded data from Vrbo does not have the price data, after a bit of looking around on their website I found the only possible way would be to use web scrapping and manually grab the price. I talked to my stake holder about the problem and they think they can compromise and do without the price or add it in manually if needed. If I have time I may revisit this problem and create a webscraping bot to get the price. It was relatively simple to get both files to look the same however I found the Vrbo downloads would sometimes double up on bookings. To fix this I wrote some code to loop through every row and compare it to the next row, If their was a double up one of the rows would be removed. Next week Ill work on the code to merge the two files and then finish up some of the other code
 
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/project4.png)
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/commits3.png)
 
 
 
