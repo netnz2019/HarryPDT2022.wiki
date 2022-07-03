@@ -81,11 +81,13 @@ This was rather simple however file coming from booking.com did not have the tot
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/commits3.png)
 
 
+***
 
 
 
+25/06/22-02/07/22:
 
+This week I wrote the code to merge the two Excel files together. With all the files now correctly formatted this was rather easy. The approach I took was to start by adding the two sheets together then sorting them by date of check in. Using [Openpyxl](https://www.bing.com/ck/a?!&&p=960333ed422ea9f04362c501114cdbd0acfe2dedbe6126e0bd0bf93643932e2bJmltdHM9MTY1NTk0MTQwNSZpZ3VpZD1lNWY3MTI1MC1iMTE1LTQ3MjgtYjE4MS1kZjBjNTA0OTRiNDQmaW5zaWQ9NTE2NA&ptn=3&fclid=1b9cf7fc-f285-11ec-9d4a-094aac1c749a&u=a1aHR0cHM6Ly9weXBpLm9yZy9wcm9qZWN0L29wZW5weXhsLw&ntb=1) made this pretty simple as the library already contained all the functionality to complete the task. I also began experimenting with different Gui options and chose to use [Kivy](https://www.bing.com/ck/a?!&&p=dc9ab12b63429a82d9df8db7226a401f666947f73e214e69a766e690fabebf32JmltdHM9MTY1Njg4Mjg2OCZpZ3VpZD04MjE3NmI0Ni02NTY0LTQ3YTgtYmRiMi0yYzIzNTI1Y2ExOTMmaW5zaWQ9NTE4NQ&ptn=3&fclid=1f7fe6d7-fb15-11ec-bb5b-9e2770cef6fa&u=a1aHR0cHM6Ly9raXZ5Lm9yZy8&ntb=1), I chose kivy as its easy to use while still maintaining functionality. I then began planning the GUI which I will soon present to my stake holder so any changes can be made.
 
-
-
-
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/project5.png)
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/commits25-2.png)
