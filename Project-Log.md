@@ -98,10 +98,30 @@ This week I wrote the code to merge the two Excel files together. With all the f
 I designed my GUI using a pretty cool piece of software I found called [Balsamiq](https://balsamiq.com/). I found this to be ideal for quickly mocking up a gui as its lack of design options actually stops you getting to carried away with small details, while still maintaining a professional look. I then presented my GUI to the stake holder .
 
 ## Stake Holder Feedback:
-Overall the stakeholder was pretty happy with the overall design, however their were a few functions they wished me to add. My design allowed the user to search a guest name and it would pull up all their important details, this would save time as it would allow the user to quickly find a name, without having to search through hundred of rows. How ever the stake holder request they be able to add details to a specific guest by search. These include, phone number, country of residence, room they booked, the price, and any other general notes. This would add a layer of complexity as the Excel file is completely overwritten each time, but ill sort that out next week. The stake holder also had a few other minor tweaks such as, a display of the number of bookings currently stored, and a table showing the guests coming to stay tonight and their corresponding details. Overall the stkae holder was happy with the design.
+Overall the stakeholder was pretty happy with the overall design, however their were a few functions they wished me to add. My design allowed the user to search a guest name and it would pull up all their important details, this would save time as it would allow the user to quickly find a name, without having to search through hundred of rows. How ever the stake holder request they be able to add details to a specific guest by search. These include, phone number, country of residence, room they booked, the price, and any other general notes. This would add a layer of complexity as the Excel file is completely overwritten each time, but ill sort that out next week. The stake holder also had a few other minor tweaks such as, a display of the number of bookings currently stored, and a table showing the guests coming to stay tonight and their corresponding details. Overall the stakeholder was happy with the design.
 
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Booking_management.png) 
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Guest%20Info.png)
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/project5.png)
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/commit7.png)
+
+
+
+***
+
+Holidays:
+
+Over the holidays I spent most of the time first turning my mock up into a GUI using PyQt5. I then linked the front end to the back end, one issue o had was the GUI timing out when a function would run such as the download. To fix this I used something called multi pathing which basically allows you to run multiple commands at once, this prevent the GUI from "Not Responding". I then tackled the issues of saving data from certain columns to another spreadsheet and then reuploading to the spreadsheet once it has been updated. This was a bit of a challenge as the order of rows in the spreadsheet changes each time it is updated. To fix this I also save the name with the corresponding data, this meant I could reupload the data to specific names. This prevent the data from becoming jumbled up. To be honest this could of been a lot cleaner, by instead saving the entire spreadsheet before it was updated then reuploading the necessary data, or maybe even using a dictionary to assigning names to values. However using the power of for loops I managed to get it working. As I didn't have access to WIFI this was just one big commit. 
+
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/project6.png)
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/commit8.png)
+
+
+***
+
+
+
+
 
 
 
