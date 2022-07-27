@@ -109,7 +109,7 @@ Overall the stakeholder was pretty happy with the overall design, however their 
 
 ***
 
-Holidays:
+## Holidays:
 
 Over the holidays I spent most of the time first turning my mock up into a GUI using PyQt5. I then linked the front end to the back end, one issue o had was the GUI timing out when a function would run such as the download. To fix this I used something called multi pathing which basically allows you to run multiple commands at once, this prevent the GUI from "Not Responding". I then tackled the issues of saving data from certain columns to another spreadsheet and then reuploading to the spreadsheet once it has been updated. This was a bit of a challenge as the order of rows in the spreadsheet changes each time it is updated. To fix this I also save the name with the corresponding data, this meant I could reupload the data to specific names. This prevent the data from becoming jumbled up. To be honest this could of been a lot cleaner, by instead saving the entire spreadsheet before it was updated then reuploading the necessary data, or maybe even using a dictionary to assigning names to values. However using the power of for loops I managed to get it working. As I didn't have access to WIFI this was just one big commit. 
 
