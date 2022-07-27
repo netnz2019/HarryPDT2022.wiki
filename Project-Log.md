@@ -94,10 +94,14 @@ This week I wrote the code to merge the two Excel files together. With all the f
 
 
 ***
+03/07/22-10/07/22:
+I designed my GUI using a pretty cool piece of software I found called [Balsamiq](https://balsamiq.com/). I found this to be ideal for quickly mocking up a gui as its lack of design options actually stops you getting to carried away with small details, while still maintaining a professional look. I then presented my GUI to the stake holder .
+
+## Stake Holder Feedback:
+Overall the stakeholder was pretty happy with the overall design, however their were a few functions they wished me to add. My design allowed the user to search a guest name and it would pull up all their important details, this would save time as it would allow the user to quickly find a name, without having to search through hundred of rows. How ever the stake holder request they be able to add details to a specific guest by search. These include, phone number, country of residence, room they booked, the price, and any other general notes. This would add a layer of complexity as the Excel file is completely overwritten each time, but ill sort that out next week. The stake holder also had a few other minor tweaks such as, a display of the number of bookings currently stored, and a table showing the guests coming to stay tonight and their corresponding details. Overall the stkae holder was happy with the design.
+
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Booking_management.png) 
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/Guest%20Info.png)
 
 
-
-## Holidays:
-
-Over the holidays I finished most of the Gui, I did t
 
