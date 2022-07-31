@@ -121,7 +121,7 @@ Over the holidays I spent most of the time first turning my mock up into a GUI u
 
 ## 25/07/22- 31/07/22:
 
-This week I finished up some of the code to link the GUI to the Excel spreadsheet. I also did some boundary testing specifically on the country, phone number and price inputs using the code bellow:
+This week I finished up some of the code to link the GUI to the Excel spreadsheet. I also did some boundary testing specifically on the country, phone number, room name and price inputs using the code below:
 
     `if int(price) > 10000:
          self.lineEdit.setPlaceholderText("To Rich")
@@ -141,6 +141,10 @@ This week I finished up some of the code to link the GUI to the Excel spreadshee
      elif len(country) < 3:
          self.lineEdit.setPlaceholderText("To Short")
          self.lineEdit.setText("")`
+
+I also then went through and commented my code, in hindsight it would have been easier to comment as I went as even I sometimes had no idea what the code was doing, which meant commenting did take quite a while. But adding the comments allows the program to be more sustainable so in the future if i come back to fix a bug ill know exactly what's going on.
+
+
 
 
 
