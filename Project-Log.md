@@ -135,6 +135,13 @@ This week I finished up some of the code to link the GUI to the Excel spreadshee
          self.lineEdit_2.setPlaceholderText("To Long")
          self.lineEdit_2.setText("")`
 
+    `if len(country) > 56:
+         self.lineEdit.setPlaceholderText("To Long")
+         self.lineEdit.setText("")
+     elif len(country) < 3:
+         self.lineEdit.setPlaceholderText("To Short")
+         self.lineEdit.setText("")`
+
 
 
 
