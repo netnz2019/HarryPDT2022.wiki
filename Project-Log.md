@@ -122,10 +122,10 @@ Over the holidays I spent most of the time first turning my mock up into a GUI u
 ## 25/07/22- 31/07/22:
 
 This week I finished up some of the code to link the GUI to the Excel spreadsheet. I also did some boundary testing specifically on the country, phone number and price inputs using the code bellow:
-if int(price) > 10000:
-    self.lineEdit.setPlaceholderText("To Rich")
-    self.lineEdit.setText("")
 
+    `if int(price) > 10000:
+                            self.lineEdit.setPlaceholderText("To Rich")
+                            self.lineEdit.setText("")`
 
 
 
