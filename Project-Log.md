@@ -128,8 +128,11 @@ This week I finished up some of the code to link the GUI to the Excel spreadshee
          self.lineEdit.setText("")`
 
     `if len(phone) > 15 or len(phone) < 4:
-             self.lineEdit.setPlaceholderText("Invalid Number")
-             self.lineEdit.setText("")`
+         self.lineEdit.setPlaceholderText("Invalid Number")
+         self.lineEdit.setText("")`
+    `if len(room) > 8:
+         self.lineEdit_2.setPlaceholderText("To Long")
+         self.lineEdit_2.setText("")`
 
 
 
