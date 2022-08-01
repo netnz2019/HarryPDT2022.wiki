@@ -145,6 +145,7 @@ This week I finished up some of the code to link the GUI to the Excel spreadshee
 I also then went through and commented my code, in hindsight it would have been easier to comment as I went as even I sometimes had no idea what the code was doing, which meant commenting did take quite a while. But adding the comments allows the program to be more sustainable so in the future if i come back to fix a bug ill know exactly what's going on.
 
 ![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/commit9.png)
+![](https://github.com/netnz2019/HarryPDT2022/blob/main/wiki%20files/commit9.png)
 
 
 
