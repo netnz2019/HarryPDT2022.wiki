@@ -24,7 +24,7 @@ End-user considerations is about making sure you consider how to better the prog
 * I made sure to have regular meetings with my stakeholder, most of these resulting in an improvement. This allowed me to best meet the requirements of the stake holder.
 * I got a hold of what the stake holder wanted the output file to look like so I could replicate it.
 * I included an option to download a custom list of dates which they say will come in handy when completing their tax
-*
+* I showed the user the GUI mock layout and allowed them to move the widgets around to their preference.
 
 
 
