@@ -15,7 +15,17 @@ Functionality is the features or functions in the program which make it more int
 ## Privacy:
 Privacy is the act of keeping important information private. I made sure to make the program as private as possible by:
 
-#The outputs coming from booking.com occasionally contain credit card information. This information in the wrong hands could lead to disaster to prevent this I completely remove that column of data. This prevents people such as cleaners or random people who may find a paper copy from potentially using their credit card.
+* The outputs coming from booking.com occasionally contain credit card information. This information in the wrong hands could lead to disaster to prevent this I completely remove that column of data. This prevents people such as cleaners or random people who may find a paper copy from potentially using their credit card.
+* To login to these booking platforms a username and password is required, I don't know a lot about programming security features however I made sure to store these on their own file and keep this only on the computer and definitely not on GitHub.
+
+## End-user considerations:
+End-user considerations is about making sure you consider how to better the program in order to best suit it to the user. This can be achieved with consultation with the user and testing. I did this by:
+
+* I made sure to have regular meetings with my stakeholder, most of these resulting in an improvement. This allowed me to best meet the requirements of the stake holder.
+* I got a hold of what the stake holder wanted the output file to look like so I could replicate it.
+* I included an option to download a custom list of dates which they say will come in handy when completing their tax
+*
+
 
 
 
